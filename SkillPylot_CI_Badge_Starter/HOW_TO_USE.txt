@@ -1,0 +1,20 @@
+SKILLPYLOT — CI BADGE STARTER
+
+This ZIP contains:
+- .github/workflows/ci.yml
+- README.md with a GitHub Actions status badge
+
+IMPORTANT:
+This is a starter package for the task shown in your screenshot, not a copy of your full existing SkillPylot source code.
+
+To use it:
+1. Extract the ZIP.
+2. Copy the .github folder into your existing project folder.
+3. Copy the badge Markdown line from this README to the top of your existing README.md.
+4. Open a terminal in your project folder and run:
+   git add .github README.md
+   git commit -m "Add CI workflow and build status badge"
+   git push
+5. On GitHub, open Actions and check that the CI workflow succeeds.
+
+If your default branch is not main or master, update the branch names in ci.yml.
